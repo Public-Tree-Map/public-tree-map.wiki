@@ -1,5 +1,3 @@
-# Welcome to the street tree map wiki!
-
 ## Initial views (desktop):
 
 ### 1 - no tree selected (home/map view)
